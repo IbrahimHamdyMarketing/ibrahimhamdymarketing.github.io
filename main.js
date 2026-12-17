@@ -15219,8 +15219,8 @@ Error generating stack: ` + i.message + `
     { src: v13_default, poster: v13_default2, brand: "\u0641\u064A\u062F\u064A\u0648 \u0625\u0639\u0644\u0627\u0646\u064A", meta: "\u0628\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064A \xB7 \u0661\u0668 \u062B\u0627\u0646\u064A\u0629" },
     { src: v14_default, poster: v14_default2, brand: "\u0646\u0633\u064A\u0645 \u0627\u0644\u0628\u062D\u0631", meta: "\u0644\u064A\u0628\u064A\u0627 \xB7 \u0662\u0660 \u062B\u0627\u0646\u064A\u0629" },
     { src: v17_default, poster: v17_default2, brand: "\u0623\u0648\u0646 \u0641\u0627\u064A\u0631", meta: "\u0645\u0637\u0627\u0639\u0645 \xB7 \u0645\u0635\u0631 \xB7 \u0663\u0668 \u062B\u0627\u0646\u064A\u0629" },
-    { src: "./v18.mp4", poster: "./v18.jpg", brand: "مطعم طرابلس", meta: "مطاعم · ليبيا · ٨٢ ثانية" },
-    { src: "./v19.mp4", poster: "./v19.jpg", brand: "ريَلز مطاعم", meta: "مطاعم وكافيهات · مصر · ٧٠ ثانية" },
+    { src: "./v18.mp4", poster: "./v18.jpg", brand: "مطعم طرابلس", meta: "مطاعم · ليبيا · ٧٧ ثانية" },
+    { src: "./v19.mp4", poster: "./v19.jpg", brand: "ريَلز مطاعم", meta: "مطاعم وكافيهات · مصر · ٦٧ ثانية" },
     { src: "./v20.mp4", poster: "./v20.jpg", brand: "مطبخ بنغازي", meta: "مطابخ وديكور · ليبيا · ٦٠ ثانية" }
   ];
   var NAV = [
